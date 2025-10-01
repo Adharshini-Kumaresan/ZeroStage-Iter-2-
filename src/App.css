@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-neutral font-body;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-heading;
+}
+
+a {
+  @apply text-primary no-underline;
+}
+
+a:hover {
+  @apply underline;
+}
+
+button {
+  @apply bg-primary text-white font-bold py-2 px-4 rounded;
+}
+
+button:hover {
+  @apply bg-secondary;
+}
+
+input,
+textarea {
+  @apply border-2 border-neutral rounded-lg p-2;
+}
+
+input:focus,
+textarea:focus {
+  @apply outline-none ring-2 ring-primary;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md;
+}
+
+.card-header {
+  @apply bg-primary text-white rounded-t-lg p-4;
+}
+
+.card-body {
+  @apply p-4;
+}
+
+.card-footer {
+  @apply bg-gray-100 rounded-b-lg p-4;
+}
